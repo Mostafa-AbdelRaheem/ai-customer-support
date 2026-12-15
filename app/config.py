@@ -1,7 +1,7 @@
 from dotenv import load_dotenv
 from pydantic_settings import BaseSettings
 
-# Load .env into the environment, so Pydantic AI also finds ANTHROPIC_API_KEY.
+# Load .env into the environment, so Pydantic AI also finds GORQ_API_KEY.
 load_dotenv()
 
 
